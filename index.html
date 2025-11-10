@@ -12,10 +12,10 @@
   <div class="grid-container">
     <div class="navbar">
       <a id="logo" href="#">My Portfolio</a>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact Us</a></li>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
       </ul>
       <span id="menu">&#9776;</span>
     </div>
@@ -40,5 +40,13 @@
       <div class="footer-right">ITS 300</div>
     </div>
   </div>
+  <script>
+  const menu = document.getElementById("menu");
+  const navLinks = document.getElementById("nav-links");
+
+  menu.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
 </body>
 </html>
